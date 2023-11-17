@@ -1,1 +1,1 @@
-This page moved to https://trovu.net/docs/users/troubleshooting/
+This page moved to https://trovu.net/docs/users/support/
